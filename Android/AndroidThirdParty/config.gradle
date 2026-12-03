@@ -27,6 +27,13 @@ ext {
     externalAndroidXViewModelKtx = 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.4.1'
     externalAndroidViewPager2 = 'androidx.viewpager2:viewpager2:1.0.0'
 
+    //markwon
+    externalMarkwon = 'io.noties.markwon:core:4.6.2'
+    externalMarkwonImage = 'io.noties.markwon:image:4.6.2'
+    externalMarkwonImageGlide = 'io.noties.markwon:image-glide:4.6.2'
+    externalLottie = 'com.airbnb.android:lottie:3.7.0'
+    externalPluginAEC = 'com.alivc.live.component:PluginAEC:1.0.0'
+
     //Test related third party libraries
     externalAndroidTestEspressoCore = 'com.android.support.test.espresso:espresso-core:2.2.2'
     externalAndroidTestRunner = 'com.android.support.test:runner:0.4.1'
@@ -38,10 +45,10 @@ ext {
 
     externalDexmakerDx = 'com.crittercism.dexmaker:dexmaker-dx:1.4'
     externalDexmakerMockito = 'com.crittercism.dexmaker:dexmaker-mockito:1.4'
+    externalAliVCInteractionMessage = 'com.aliyun.sdk.android:AliVCInteractionMessage:1.7.0'
 
     //Application Layer
     externalEventBus = 'org.greenrobot:eventbus:3.1.1'
-    externalAliyunOSS = 'com.aliyun.dpa:oss-android-sdk:+'
     externalPagerSlidingTabStrip = 'com.astuetz:pagerslidingtabstrip:1.0.1'
     externalEasyPermissions = 'pub.devrel:easypermissions:3.0.0'
     externalOrmLiteAndroid = 'com.j256.ormlite:ormlite-android:4.48'
@@ -90,17 +97,23 @@ ext {
     externalARouter = 'com.alibaba:arouter-api:1.5.2'
     externalARouterCompiler = 'com.alibaba:arouter-compiler:1.5.2'
 
+       //markwon
+    externalMarkwon = 'io.noties.markwon:core:4.6.2'
+    externalMarkwonImage = 'io.noties.markwon:image:4.6.2'
+    externalMarkwonImageGlide = 'io.noties.markwon:image-glide:4.6.2'
+
     //Aliyun SDK
     externalAnt = 'org.apache.ant:ant:1.9.16'
     externalFatAarPlugin = 'com.github.kezong:fat-aar:1.3.8'
     externalWupPlugin = 'digital.wup:android-maven-publish:3.6.2'
     externalAliyunVodUpload = 'com.aliyun.video.android:upload:1.6.6'
-    externalAliyunOSS = 'com.aliyun.dpa:oss-android-sdk:2.9.11'
-    externalAliyunQueen = 'com.aliyun.maliang.android:queen:6.8.1-official-pro'
+    externalAliyunOSS = 'com.aliyun.dpa:oss-android-sdk:2.9.21'
+    externalAliyunQueen = 'com.aliyun.maliang.android:queen:6.9.1-official-pro'
+    externalAliyunQueen_16KB = 'com.aliyun.maliang.android:queen:6.9.1_16k-official-pro'
     externalAliyunQueenUI = 'com.aliyun.maliang.android:queen_menu:6.8.1-official-pro-tiny'
     externalAliyunQueenFramwork = 'com.aliyun.maliang.android:queen_aio_framework:6.7.0-official'
     externalAnimoji = 'com.aliyun.animoji:animoji:1.2@aar'
-    externalRtsSDK = 'com.aliyun.rts.android:RtsSDK:2.6.0'
+    externalRtsSDK = 'com.aliyun.rts.android:RtsSDK:7.20.0'
 
     if(project.hasProperty("svideoIndependent") && "true".equalsIgnoreCase(svideoIndependent)){
         externalAlivcFFmpeg =  'com.aliyun.video.android:AlivcFFmpeg:4.3.6.0-part-SNAPSHOT'
@@ -111,14 +124,17 @@ ext {
     externalSvideopro = 'com.aliyun.video.android:svideopro:6.7.0'
     externalSvideostandard = 'com.aliyun.video.android:svideostandard:6.7.0'
     externalSvideosnap = 'com.aliyun.video.android:svideosnap:6.7.0'
-    externalPlayerFull = 'com.aliyun.sdk.android:AliyunPlayer:7.1.0-full'
-    externalPlayerPart = 'com.aliyun.sdk.android:AliyunPlayer:7.1.0-part'
-    externalARTC = 'com.aliyun.sdk.android:AlivcArtc:6.21.0'
+    externalPlayerFull = 'com.aliyun.sdk.android:AliyunPlayer:7.20.0-full'
+    externalPlayerPart = 'com.aliyun.sdk.android:AliyunPlayer:7.20.0-part'
+    externalPlayerFullDowngrade = 'com.aliyun.sdk.android:AliyunPlayer:5.5.2.0-full'
+    externalARTC = 'com.aliyun.sdk.android:AlivcArtc:7.20.0'
+    externalARTCDowngrade = 'com.aliyun.sdk.android:AlivcArtc:5.5.2.0'
     externalAlivcConan = 'com.alivc.conan:AlivcConan:1.0.5'
     externalAlivcCore = 'com.aliyun.video.android:core:1.2.2'
     externalLivePusherInteractive = "com.alivc.pusher:AlivcLivePusher_Interactive:6.17.0"
-    externalLivePusher = "com.alivc.pusher:AlivcLivePusher:6.17.0"
-    externalAllInOne = 'com.aliyun.aio:AliVCSDK_Standard:7.0.0'
+    externalLivePusher = "com.alivc.pusher:AlivcLivePusher:7.20.0"
+    externalAllInOne = 'com.aliyun.aio:AliVCSDK_Standard:7.20.0'
+    externalAliVCInteractionMessage = 'com.aliyun.sdk.android:AliVCInteractionMessage:1.7.0'
 
     externalAUIRoomEngine = 'com.aliyun.auikits.android:roomengine:1.3.0'
 
